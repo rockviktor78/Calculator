@@ -1,0 +1,48 @@
+body {
+    Schriftfamilie: „Kanit“, serifenlos;
+    margin: 0%;
+}
+
+table {
+    width: 100%;
+    height: 70vh;
+    color: white;
+    background-color: #291157;
+}
+
+td {
+    width: 25%;
+    text-align: center;
+    background-color: rgb(26, 5, 65);
+    font-size: 24px;
+}
+
+td:hover{
+    background-color: rgb(60, 6, 110);
+    cursor: pointer;
+}
+
+#resultArea {
+    height: 30vh;
+    background-color: rgb(97, 55, 145);
+    color: white;
+    font-size: 64px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+
+#result{
+    background-color: rgb(99, 12, 91)
+}
+
+#result:hover{
+    background-color: rgb(134, 4, 121)
+}
+
+.highlight {
+    background-color: rgb(15, 3, 46);
+}
